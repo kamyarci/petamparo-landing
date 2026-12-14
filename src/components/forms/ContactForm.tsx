@@ -1,57 +1,27 @@
+"use client";
+
+import type { FormEvent } from "react";
+import FormField from "@/components/ui/FormField";
+import { contactFormFields } from "@/data/contact-form";
+import { useFormValidity } from "@/hooks/useFormValidity";
+
 export default function ContactForm() {
+  const { isValid, handleInput } = useFormValidity();
+
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+  }
+
   return (
-    <form className="flex flex-col gap-4">
-      <div className="flex flex-col gap-1">
-        <label htmlFor="name" className="text-sm font-bold">
-          Nome
-        </label>
-
-        <input
-          id="name"
-          name="name"
-          type="text"
-          placeholder="Seu nome"
-          autoComplete="name"
-          required
-          className="w-full rounded-xl border border-brand-violet/60 bg-transparent px-4 py-3"
-        />
-      </div>
-
-      <div className="flex flex-col gap-1">
-        <label htmlFor="email" className="text-sm font-bold">
-          E-mail
-        </label>
-
-        <input
-          id="email"
-          name="email"
-          type="email"
-          placeholder="voce@exemplo.com"
-          autoComplete="email"
-          required
-          className="w-full rounded-xl border border-brand-violet/60 bg-transparent px-4 py-3"
-        />
-      </div>
-
-      <div className="flex flex-col gap-1">
-        <label htmlFor="message" className="text-sm font-bold">
-          Mensagem
-        </label>
-
-        <textarea
-          id="message"
-          name="message"
-          placeholder="Como posso ajudar?"
-          rows={4}
-          required
-          className="w-full resize-none rounded-xl border border-brand-violet/60 bg-transparent px-4 py-3"
-        />
-      </div>
+    <form className="flex flex-col gap-4" onInput={handleInput} onSubmit={handleSubmit}>
+      {contactFormFields.map((field) => (
+        <FormField key={field.name} {...field} />
+      ))}
 
       <button
         type="submit"
-        disabled
-        className="w-full rounded-button bg-brand-violet px-6 py-4 font-bold text-brand-ivory"
+        disabled={!isValid}
+        className="w-full rounded-button bg-brand-violet px-6 py-4 font-bold text-brand-ivory transition-all duration-300 ease-out enabled:hover:bg-brand-saffron enabled:hover:text-brand-violet enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40 motion-safe:enabled:hover:-translate-y-0.5"
       >
         Enviar mensagem
       </button>

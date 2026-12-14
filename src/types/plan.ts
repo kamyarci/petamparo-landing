@@ -1,7 +1,12 @@
+export type PlanFeature = {
+  label: string;
+  included: boolean;
+};
+
 export type Plan = {
   name: string;
   price: number;
-  features: string[];
-  buttonLabel: string;
+  description: string;
+  features: PlanFeature[];
   highlighted: boolean;
 };

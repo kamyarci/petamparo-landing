@@ -23,9 +23,9 @@ export default function FAQ() {
       <Image
         src="/shapes/paw.svg"
         alt=""
-        width={300}
-        height={300}
-        className="absolute -bottom-12 -left-12 -z-10 h-auto"
+        width={360}
+        height={360}
+        className="absolute -bottom-18 -left-18 -z-10 h-auto"
       />
 
       <div className="col-span-2">

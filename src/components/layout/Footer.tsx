@@ -4,7 +4,7 @@ import { navigation } from "@/data/navigation";
 
 export default function Footer() {
   return (
-    <footer className="flex items-start justify-between gap-12 px-12 pt-14 pb-8 text-brand-ivory">
+    <footer className="mx-auto flex max-w-page items-start justify-between gap-12 px-12 pt-14 pb-8 text-brand-ivory">
       <div className="flex flex-col gap-5">
         <Link href="/">
           <Image

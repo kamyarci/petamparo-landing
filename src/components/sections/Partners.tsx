@@ -1,5 +1,5 @@
 import PlanCard from "@/components/ui/PlanCard";
-import { plans } from "@/data/plans";
+import { planFootnote, plans } from "@/data/plans";
 
 export default function Partners() {
   return (
@@ -15,11 +15,13 @@ export default function Partners() {
         </p>
       </div>
 
-      <div className="grid grid-cols-3 gap-20">
+      <div className="mx-auto mt-4 grid w-full max-w-5xl grid-cols-3 items-stretch gap-6">
         {plans.map((plan) => (
           <PlanCard key={plan.name} {...plan} />
         ))}
       </div>
+
+      <p className="text-center text-sm text-brand-ivory/60">{planFootnote}</p>
     </section>
   );
 }
