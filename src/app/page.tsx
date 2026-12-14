@@ -13,7 +13,7 @@ import Footer from "@/components/layout/Footer";
 export default function Home() {
   return (
     <>
-      <main className="mx-auto max-w-page p-6">
+      <main className="mx-auto max-w-page p-3 md:p-6">
         <section className="rounded-section bg-brand-saffron text-brand-violet">
           <Header />
           <Hero />

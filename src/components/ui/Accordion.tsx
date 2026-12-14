@@ -36,7 +36,7 @@ export default function Accordion({ items }: AccordionProps) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => toggleItem(index)}
-                className="flex w-full items-center justify-between gap-4 px-7 py-4 text-left font-bold"
+                className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-bold md:px-7"
               >
                 {item.question}
 
@@ -50,7 +50,7 @@ export default function Accordion({ items }: AccordionProps) {
               id={panelId}
               aria-labelledby={buttonId}
               hidden={!isOpen}
-              className="px-7 pb-5 leading-relaxed"
+              className="px-5 pb-5 leading-relaxed md:px-7"
             >
               <p>{item.answer}</p>
             </div>

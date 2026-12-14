@@ -20,7 +20,7 @@ function FeatureIcon({ included }: { included: boolean }) {
 export default function PlanCard({ name, price, description, features, highlighted }: Plan) {
   return (
     <article
-      className={`relative flex flex-col rounded-card p-6 text-brand-violet transition-transform duration-300 ease-out motion-safe:hover:-translate-y-2.5 ${
+      className={`relative flex h-full flex-col rounded-card p-6 text-brand-violet transition-transform duration-300 ease-out motion-safe:hover:-translate-y-2.5 ${
         highlighted ? "bg-brand-saffron" : "bg-brand-ivory"
       }`}
     >

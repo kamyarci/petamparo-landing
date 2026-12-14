@@ -5,15 +5,15 @@ export default function Adoption() {
   return (
     <section
       id="adocao"
-      className="mt-6 grid grid-cols-2 items-center gap-8 rounded-section bg-brand-ivory px-12 py-12 text-brand-violet"
+      className="mt-6 grid grid-cols-1 items-center gap-8 rounded-section bg-brand-ivory px-6 py-12 text-brand-violet md:px-10 desktop:grid-cols-2 desktop:px-12"
     >
       <div className="flex flex-col items-start gap-5">
-        <h2 className="text-5xl leading-tight font-extrabold">
+        <h2 className="text-4xl leading-tight font-extrabold desktop:text-5xl">
           Encontrar um lar
           <br />é só o começo.
         </h2>
 
-        <p className="text-xl">
+        <p className="text-lg desktop:text-xl">
           Um encontro muda uma vida. A responsabilidade faz essa mudança durar.
         </p>
 
@@ -40,7 +40,7 @@ export default function Adoption() {
         alt="Mulher abraçando um cachorro"
         width={800}
         height={600}
-        className="h-auto w-full"
+        className="mx-auto h-auto w-full max-w-md desktop:max-w-none"
       />
     </section>
   );

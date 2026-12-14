@@ -6,10 +6,10 @@ export default function FAQ() {
   return (
     <section
       id="faq"
-      className="relative isolate grid grid-cols-3 gap-12 overflow-hidden rounded-section bg-brand-lavender px-12 py-12 text-brand-violet"
+      className="relative isolate grid grid-cols-1 gap-8 overflow-hidden rounded-section bg-brand-lavender px-6 py-12 text-brand-violet md:px-10 desktop:grid-cols-3 desktop:gap-12 desktop:px-12"
     >
       <div className="flex flex-col gap-6">
-        <h2 className="text-5xl leading-tight font-extrabold">
+        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl">
           Perguntas
           <br />
           frequentes
@@ -25,10 +25,10 @@ export default function FAQ() {
         alt=""
         width={360}
         height={360}
-        className="absolute -bottom-18 -left-18 -z-10 h-auto"
+        className="absolute -bottom-12 -left-12 -z-10 h-auto w-48 desktop:-bottom-18 desktop:-left-18 desktop:w-auto"
       />
 
-      <div className="col-span-2">
+      <div className="desktop:col-span-2">
         <Accordion items={faqItems} />
       </div>
     </section>

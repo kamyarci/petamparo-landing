@@ -1,11 +1,14 @@
-import PlanCard from "@/components/ui/PlanCard";
+import PlanSelector from "@/components/ui/PlanSelector";
 import { planFootnote, plans } from "@/data/plans";
 
 export default function Partners() {
   return (
-    <section id="parceiros" className="flex flex-col gap-8 px-16 py-20 text-brand-ivory">
+    <section
+      id="parceiros"
+      className="flex flex-col gap-8 px-6 py-16 text-brand-ivory md:px-10 desktop:px-16 desktop:py-20"
+    >
       <div className="flex flex-col gap-3">
-        <h2 className="text-5xl leading-tight font-extrabold">
+        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl">
           Seu trabalho também pode ser <span className="text-brand-saffron">amparo.</span>
         </h2>
 
@@ -15,11 +18,7 @@ export default function Partners() {
         </p>
       </div>
 
-      <div className="mx-auto mt-4 grid w-full max-w-5xl grid-cols-3 items-stretch gap-6">
-        {plans.map((plan) => (
-          <PlanCard key={plan.name} {...plan} />
-        ))}
-      </div>
+      <PlanSelector plans={plans} />
 
       <p className="text-center text-sm text-brand-ivory/60">{planFootnote}</p>
     </section>

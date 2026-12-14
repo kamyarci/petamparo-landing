@@ -19,7 +19,9 @@
   --radius-section: 2rem;
   --radius-button: 9999px;
 
-  --container-page: 1800px;
+  --breakpoint-desktop: 65.625rem; /* 1050px */
+
+  --container-page: 1550px;
   --container-content: 80rem;
   --container-reading: 48rem;
 }
@@ -31,7 +33,12 @@
 
 @layer base {
   html {
+    font-size: 87.5%;
     scroll-behavior: smooth;
+  }
+
+  [id] {
+    scroll-margin-top: 1.5rem;
   }
 
   body {
