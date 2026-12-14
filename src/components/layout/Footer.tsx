@@ -1,0 +1,57 @@
+import Image from "next/image";
+import Link from "next/link";
+import { navigation } from "@/data/navigation";
+
+export default function Footer() {
+  return (
+    <footer className="flex items-start justify-between gap-12 px-12 pt-14 pb-8 text-brand-ivory">
+      <div className="flex flex-col gap-5">
+        <Link href="/">
+          <Image
+            src="/brand/logo-ivory.svg"
+            alt="PetAmparo"
+            width={200}
+            height={40}
+            className="h-auto"
+          />
+        </Link>
+
+        <p className="text-sm leading-relaxed text-brand-lavender">
+          Proteção animal é um compromisso coletivo.
+          <br />
+          PetAmparo. O cuidado nos conecta.
+        </p>
+      </div>
+
+      <div className="flex flex-col items-end gap-10">
+        <nav aria-label="Navegação do rodapé">
+          <ul className="flex items-center gap-7">
+            {navigation.map(({ label, href }) => (
+              <li key={href}>
+                <a href={href} className="text-sm transition-colors hover:text-brand-saffron">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="Informações legais">
+          <ul className="flex items-center gap-6 text-sm text-brand-lavender">
+            <li>
+              <Link href="/privacidade" className="hover:underline">
+                Privacidade
+              </Link>
+            </li>
+
+            <li>
+              <Link href="/termos-de-uso" className="hover:underline">
+                Termos de uso
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  );
+}

@@ -11,8 +11,8 @@
   --color-secondary: var(--color-brand-saffron);
   --color-accent: var(--color-brand-tangerine);
 
-  --color-background: var(--color-brand-ivory);
-  --color-foreground: var(--color-brand-violet);
+  --color-background: var(--color-brand-violet);
+  --color-foreground: var(--color-brand-ivory);
   --color-surface: var(--color-brand-lavender);
 
   --radius-card: 1.5rem;

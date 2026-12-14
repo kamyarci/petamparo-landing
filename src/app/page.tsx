@@ -1,9 +1,35 @@
+import Header from "@/components/layout/Header";
+import Hero from "@/components/sections/Hero";
+import HowItWorks from "@/components/sections/HowItWorks";
+import AnimalCare from "@/components/sections/AnimalCare";
+import DonationSecurity from "@/components/sections/DonationSecurity";
+import GeneralFund from "@/components/sections/GeneralFund";
+import Adoption from "@/components/sections/Adoption";
+import Partners from "@/components/sections/Partners";
+import FAQ from "@/components/sections/FAQ";
+import Contact from "@/components/sections/Contact";
+import Footer from "@/components/layout/Footer";
+
 export default function Home() {
   return (
-    <main className="p-10">
-      <h1 className="font-display text-5xl">O cuidado nos conecta.</h1>
+    <>
+      <main className="p-6">
+        <section className="rounded-section bg-brand-saffron text-brand-violet">
+          <Header />
+          <Hero />
+        </section>
 
-      <p className="mt-4 font-sans text-lg">Doe com segurança. Adote com amor.</p>
-    </main>
+        <HowItWorks />
+        <AnimalCare />
+        <DonationSecurity />
+        <GeneralFund />
+        <Adoption />
+        <Partners />
+        <FAQ />
+        <Contact />
+      </main>
+
+      <Footer />
+    </>
   );
 }
