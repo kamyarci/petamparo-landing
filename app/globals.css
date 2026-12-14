@@ -1,1 +1,62 @@
 @import "tailwindcss";
+
+@theme {
+  --color-brand-violet: #35235f;
+  --color-brand-saffron: #ffc343;
+  --color-brand-tangerine: #ff865f;
+  --color-brand-lavender: #e5ddf5;
+  --color-brand-ivory: #fcfaf6;
+
+  --color-primary: var(--color-brand-violet);
+  --color-secondary: var(--color-brand-saffron);
+  --color-accent: var(--color-brand-tangerine);
+
+  --color-background: var(--color-brand-ivory);
+  --color-foreground: var(--color-brand-violet);
+  --color-surface: var(--color-brand-lavender);
+
+  --radius-card: 1.5rem;
+  --radius-section: 2rem;
+  --radius-button: 9999px;
+
+  --container-content: 80rem;
+  --container-reading: 48rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-nunito-sans);
+  --font-display: var(--font-dela-gothic-one);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-nunito-sans), sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-saffron);
+    color: var(--color-brand-violet);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
