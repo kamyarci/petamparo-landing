@@ -153,7 +153,7 @@ export default function Header() {
                   >
                     <span
                       aria-hidden="true"
-                      className="absolute left-0 size-8 scale-0 -rotate-45 bg-current mask-[url(/shapes/paw-icon.svg)] mask-contain mask-center mask-no-repeat transition duration-300 ease-out group-hover:scale-100 group-hover:rotate-12 group-focus-visible:scale-100 group-focus-visible:rotate-12 motion-reduce:transition-none"
+                      className="absolute left-0 size-8 scale-0 -rotate-45 bg-current mask-[url(/shapes/paw-yellow.svg)] mask-contain mask-center mask-no-repeat transition duration-300 ease-out group-hover:scale-100 group-hover:rotate-12 group-focus-visible:scale-100 group-focus-visible:rotate-12 motion-reduce:transition-none"
                     />
                     <span className="transition-transform duration-300 ease-out group-hover:translate-x-12 group-focus-visible:translate-x-12 motion-reduce:transition-none">
                       {label}

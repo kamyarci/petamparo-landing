@@ -64,7 +64,7 @@ export default function AdoptButton() {
         Quero conhecer meu novo amigo
         <span
           aria-hidden="true"
-          className="size-6 shrink-0 bg-current mask-[url(/shapes/paw-icon.svg)] mask-contain mask-center mask-no-repeat transition duration-300 ease-out group-hover:scale-125 group-hover:rotate-12 motion-reduce:transition-none"
+          className="size-6 shrink-0 bg-current mask-[url(/shapes/paw-yellow.svg)] mask-contain mask-center mask-no-repeat transition duration-300 ease-out group-hover:scale-125 group-hover:rotate-12 motion-reduce:transition-none"
         />
       </a>
 

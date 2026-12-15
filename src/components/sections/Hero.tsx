@@ -35,7 +35,7 @@ export default function Hero() {
               {pawSteps.map((step) => (
                 <span
                   key={step}
-                  className={`size-3.5 scale-50 rotate-90 bg-current mask-[url(/shapes/paw-icon.svg)] mask-contain mask-center mask-no-repeat opacity-0 transition duration-200 ease-out group-hover:scale-100 group-hover:opacity-100 motion-reduce:transition-none ${step}`}
+                  className={`size-3.5 scale-50 rotate-90 bg-current mask-[url(/shapes/paw-yellow.svg)] mask-contain mask-center mask-no-repeat opacity-0 transition duration-200 ease-out group-hover:scale-100 group-hover:opacity-100 motion-reduce:transition-none ${step}`}
                 />
               ))}
             </span>
