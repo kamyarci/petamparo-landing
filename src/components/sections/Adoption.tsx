@@ -10,13 +10,13 @@ export default function Adoption() {
     >
       <div className="flex flex-col items-start gap-5">
         <h2 className="text-4xl leading-tight font-extrabold desktop:text-5xl">
-          Seu próximo pet
+          Seu melhor amigo
           <br />
           está te esperando!
         </h2>
 
         <p className="text-lg desktop:text-xl">
-          Cada animal aqui tem uma história de resgate, cuidado e superação. Agora só falta um lar
+          Cada bichinho aqui tem uma história de resgate, cuidado e superação. Agora só falta um lar
           cheio de amor pra chamar de seu.
         </p>
 

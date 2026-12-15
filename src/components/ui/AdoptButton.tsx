@@ -53,15 +53,15 @@ export default function AdoptButton() {
   }
 
   return (
-    <div className="relative mt-3">
+    <div className="relative mt-3 w-full min-[30rem]:w-auto">
       <a
         href="#contato"
         onClick={handleClick}
-        className={`group inline-flex items-center gap-3 rounded-button bg-brand-tangerine px-8 py-4 text-lg font-extrabold text-brand-violet transition duration-300 ease-out hover:bg-brand-saffron active:scale-95 motion-safe:hover:-translate-y-1 ${
+        className={`group flex items-center justify-center gap-2 rounded-button bg-brand-tangerine px-6 py-4 font-extrabold text-brand-violet transition duration-300 ease-out hover:bg-brand-saffron active:scale-95 motion-safe:hover:-translate-y-1 md:gap-3 md:px-8 md:text-lg ${
           isBursting ? "pointer-events-none scale-0" : ""
         }`}
       >
-        Quero conhecer meu novo pet
+        Quero conhecer meu novo amigo
         <span
           aria-hidden="true"
           className="size-6 shrink-0 bg-current mask-[url(/shapes/paw-icon.svg)] mask-contain mask-center mask-no-repeat transition duration-300 ease-out group-hover:scale-125 group-hover:rotate-12 motion-reduce:transition-none"

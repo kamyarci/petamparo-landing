@@ -8,7 +8,7 @@ export default function Partners() {
       className="flex flex-col gap-8 px-6 py-16 text-brand-ivory md:px-10 desktop:px-16 desktop:py-20"
     >
       <div className="flex flex-col gap-3">
-        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl">
+        <h2 className="text-4xl leading-tight font-extrabold text-balance md:text-5xl">
           Seja um parceiro e <span className="text-brand-saffron">transforme vidas</span> com a
           gente
         </h2>

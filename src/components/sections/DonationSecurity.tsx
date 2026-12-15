@@ -8,7 +8,7 @@ export default function DonationSecurity() {
       />
 
       <div className="flex flex-col items-start gap-6">
-        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl desktop:text-6xl">
+        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl xl:text-6xl">
           Sem desvios,
           <br />
           sem intermediários.
@@ -24,7 +24,7 @@ export default function DonationSecurity() {
         </a>
       </div>
 
-      <div className="relative isolate flex flex-col gap-10 md:gap-20">
+      <div className="relative isolate mx-auto flex w-full max-w-md flex-col gap-10 desktop:max-w-none desktop:gap-20">
         <svg
           aria-hidden="true"
           viewBox="0 0 600 480"
@@ -41,22 +41,22 @@ export default function DonationSecurity() {
           />
         </svg>
 
-        <div className="w-5/6 self-start rounded-full bg-brand-ivory px-6 py-4 text-center md:w-4/6 md:px-8 md:py-5">
-          <h3 className="text-2xl font-extrabold md:text-3xl">Sua doação</h3>
-          <p className="mt-1 md:text-lg">Vinculada a um caso real.</p>
+        <div className="self-start rounded-full bg-brand-ivory px-7 py-3 text-center desktop:w-4/6 desktop:px-8 desktop:py-5">
+          <h3 className="text-xl font-extrabold desktop:text-3xl">Sua doação</h3>
+          <p className="text-sm desktop:mt-1 desktop:text-lg">Vinculada a um caso real.</p>
         </div>
 
-        <div className="w-5/6 self-end rounded-full bg-brand-lavender px-6 py-4 text-center md:w-3/4 md:px-8 md:py-5">
-          <h3 className="text-2xl font-extrabold md:text-3xl">Valor guardado</h3>
-          <p className="mt-1 md:text-lg">Até comprovar o atendimento.</p>
+        <div className="self-end rounded-full bg-brand-lavender px-7 py-3 text-center desktop:w-3/4 desktop:px-8 desktop:py-5">
+          <h3 className="text-xl font-extrabold desktop:text-3xl">Valor guardado</h3>
+          <p className="text-sm desktop:mt-1 desktop:text-lg">Até comprovar o atendimento.</p>
         </div>
 
-        <div className="w-full self-center rounded-full bg-brand-violet px-6 py-4 text-center text-brand-ivory md:w-3/4 md:px-8 md:py-5">
-          <h3 className="text-2xl font-extrabold text-brand-saffron md:text-3xl">
+        <div className="self-center rounded-full bg-brand-violet px-7 py-3 text-center text-brand-ivory desktop:w-3/4 desktop:px-8 desktop:py-5">
+          <h3 className="text-xl font-extrabold text-brand-saffron desktop:text-3xl">
             Quem cuidou recebe.
           </h3>
 
-          <p className="mt-1 md:text-lg">Direto, sem intermediários.</p>
+          <p className="text-sm desktop:mt-1 desktop:text-lg">Direto, sem intermediários.</p>
         </div>
       </div>
     </section>

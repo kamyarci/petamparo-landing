@@ -52,24 +52,24 @@ export default function Header() {
   }
 
   return (
-    <header className="relative flex items-center justify-between gap-8 px-6 py-6 text-brand-violet md:px-10 desktop:px-12 desktop:py-8">
-      <Link href="/" aria-label="PetAmparo — Página inicial">
+    <header className="relative flex items-center justify-between gap-6 px-6 py-6 text-brand-violet md:px-10 desktop:px-12 desktop:py-8 xl:gap-8">
+      <Link href="/" aria-label="PetAmparo — Página inicial" className="shrink-0">
         <Image
           src="/brand/logo-violet.svg"
           alt="PetAmparo"
           width={200}
           height={40}
-          className="h-auto w-[9rem] md:w-[12.5rem]"
+          className="h-auto w-[9rem] md:w-[12.5rem] desktop:w-40 xl:w-[12.5rem]"
         />
       </Link>
 
-      <nav aria-label="Navegação principal" className="hidden xl:block">
-        <ul className="flex items-center gap-7">
+      <nav aria-label="Navegação principal" className="hidden desktop:block">
+        <ul className="flex items-center gap-4 xl:gap-7">
           {navigation.map(({ label, href }) => (
             <li key={href}>
               <a
                 href={href}
-                className="text-lg font-extrabold whitespace-nowrap transition-opacity hover:opacity-70"
+                className="relative font-extrabold whitespace-nowrap after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-current after:transition-transform after:duration-300 after:ease-out hover:after:scale-x-100 motion-reduce:after:transition-none xl:text-lg"
               >
                 {label}
               </a>
@@ -78,7 +78,7 @@ export default function Header() {
         </ul>
       </nav>
 
-      <RippleButton className="hidden w-60 rounded-button border border-brand-violet px-7 py-3 font-bold whitespace-nowrap xl:block">
+      <RippleButton className="hidden shrink-0 rounded-button border border-brand-violet px-5 py-3 font-bold whitespace-nowrap desktop:block xl:w-60 xl:px-7">
         Acessar plataforma
       </RippleButton>
 
@@ -89,7 +89,7 @@ export default function Header() {
         aria-controls="mobile-menu"
         aria-label="Abrir menu"
         onClick={() => setIsMenuOpen(true)}
-        className="flex size-11 items-center justify-center rounded-full border border-brand-violet transition-colors hover:bg-brand-violet hover:text-brand-saffron xl:hidden"
+        className="flex size-11 items-center justify-center rounded-full border border-brand-violet transition-colors hover:bg-brand-violet hover:text-brand-saffron desktop:hidden"
       >
         <svg
           aria-hidden="true"
@@ -110,7 +110,7 @@ export default function Header() {
           role="dialog"
           aria-modal="true"
           aria-label="Menu"
-          className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-brand-saffron px-9 py-9 text-brand-violet transition-opacity duration-300 md:px-16 md:py-12 xl:hidden starting:opacity-0"
+          className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-brand-saffron px-9 py-9 text-brand-violet transition-opacity duration-300 md:px-16 md:py-12 desktop:hidden starting:opacity-0"
         >
           <div className="flex items-center justify-between gap-8">
             <Image
@@ -149,9 +149,15 @@ export default function Header() {
                   <a
                     href={href}
                     onClick={handleMenuLinkClick}
-                    className="text-3xl font-extrabold transition-opacity hover:opacity-70 md:text-4xl"
+                    className="group relative flex w-fit items-center text-3xl font-extrabold md:text-4xl"
                   >
-                    {label}
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-0 size-8 scale-0 -rotate-45 bg-current mask-[url(/shapes/paw-icon.svg)] mask-contain mask-center mask-no-repeat transition duration-300 ease-out group-hover:scale-100 group-hover:rotate-12 group-focus-visible:scale-100 group-focus-visible:rotate-12 motion-reduce:transition-none"
+                    />
+                    <span className="transition-transform duration-300 ease-out group-hover:translate-x-12 group-focus-visible:translate-x-12 motion-reduce:transition-none">
+                      {label}
+                    </span>
                   </a>
                 </li>
               ))}

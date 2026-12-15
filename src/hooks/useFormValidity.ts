@@ -7,5 +7,9 @@ export function useFormValidity() {
     setIsValid(event.currentTarget.checkValidity());
   }
 
-  return { isValid, handleInput };
+  function handleReset() {
+    setIsValid(false);
+  }
+
+  return { isValid, handleInput, handleReset };
 }

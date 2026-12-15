@@ -5,12 +5,11 @@ export default function Contact() {
   return (
     <section
       id="contato"
-      className="mt-6 grid grid-cols-1 items-center gap-8 rounded-section bg-brand-ivory px-6 py-12 text-brand-violet md:grid-cols-2 md:px-10 desktop:grid-cols-9 desktop:px-12"
+      className="mt-6 grid grid-cols-1 items-center gap-8 rounded-section bg-brand-ivory px-6 py-12 text-brand-violet md:grid-cols-2 md:px-10 desktop:grid-cols-12 desktop:px-12 xl:grid-cols-9"
     >
-      <div className="flex flex-col gap-6 md:col-span-2">
-        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl desktop:text-6xl">
-          Fale
-          <br />
+      <div className="flex flex-col gap-3 md:col-span-2 desktop:col-span-3 desktop:gap-6 xl:col-span-2">
+        <h2 className="text-4xl leading-tight font-extrabold md:text-5xl xl:text-6xl">
+          Fale <br className="hidden desktop:block" />
           conosco
         </h2>
 
@@ -19,7 +18,7 @@ export default function Contact() {
         </p>
       </div>
 
-      <div className="desktop:col-span-3">
+      <div className="desktop:col-span-5 xl:col-span-3">
         <ContactForm />
       </div>
 

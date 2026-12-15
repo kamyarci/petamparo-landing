@@ -9,11 +9,11 @@ export default function HowItWorks() {
   return (
     <section
       id="como-funciona"
-      className="grid grid-cols-1 items-center gap-6 px-6 pt-16 pb-20 text-brand-ivory md:px-10 desktop:grid-cols-2 desktop:gap-x-16 desktop:gap-y-10 desktop:px-16 desktop:pt-24 desktop:pb-40"
+      className="grid grid-cols-1 items-center gap-6 px-6 pt-16 pb-20 text-brand-ivory md:px-10 desktop:grid-cols-[6fr_5fr] desktop:gap-x-16 desktop:gap-y-10 desktop:px-16 desktop:pt-24 desktop:pb-40 xl:grid-cols-2"
     >
-      <h2 className="text-4xl leading-tight font-extrabold md:text-5xl">
-        Veja como <span className="text-brand-saffron">o seu apoio</span>
-        <br />
+      <h2 className="text-4xl leading-tight font-extrabold text-balance md:text-5xl">
+        Veja como <span className="text-brand-saffron">o seu apoio</span>{" "}
+        <br className="hidden md:block" />
         transforma vidas
       </h2>
 
