@@ -9,23 +9,23 @@ type Ripple = {
   size: number;
 };
 
-type RippleButtonProps = ComponentProps<"button"> & {
+type RippleLinkProps = ComponentProps<"a"> & {
   rippleColor?: string;
   duration?: string;
 };
 
-export default function RippleButton({
+export default function RippleLink({
   children,
   className = "",
   rippleColor = "var(--color-brand-violet)",
   duration = "1200ms",
   onPointerEnter,
   ...props
-}: RippleButtonProps) {
+}: RippleLinkProps) {
   const [ripples, setRipples] = useState<Ripple[]>([]);
   const nextIdRef = useRef(0);
 
-  function handlePointerEnter(event: PointerEvent<HTMLButtonElement>) {
+  function handlePointerEnter(event: PointerEvent<HTMLAnchorElement>) {
     onPointerEnter?.(event);
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -45,8 +45,7 @@ export default function RippleButton({
   }
 
   return (
-    <button
-      type="button"
+    <a
       {...props}
       onPointerEnter={handlePointerEnter}
       className={`relative isolate overflow-hidden ${className}`}
@@ -75,6 +74,6 @@ export default function RippleButton({
           }}
         />
       ))}
-    </button>
+    </a>
   );
 }
