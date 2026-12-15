@@ -1,4 +1,5 @@
 import Image from "next/image";
+import AdoptButton from "@/components/ui/AdoptButton";
 import { adoptionSteps } from "@/data/adoption";
 
 export default function Adoption() {
@@ -9,12 +10,14 @@ export default function Adoption() {
     >
       <div className="flex flex-col items-start gap-5">
         <h2 className="text-4xl leading-tight font-extrabold desktop:text-5xl">
-          Encontrar um lar
-          <br />é só o começo.
+          Seu próximo pet
+          <br />
+          está te esperando!
         </h2>
 
         <p className="text-lg desktop:text-xl">
-          Um encontro muda uma vida. A responsabilidade faz essa mudança durar.
+          Cada animal aqui tem uma história de resgate, cuidado e superação. Agora só falta um lar
+          cheio de amor pra chamar de seu.
         </p>
 
         <div className="flex flex-col gap-5">
@@ -27,12 +30,7 @@ export default function Adoption() {
           ))}
         </div>
 
-        <a
-          href="#contato"
-          className="rounded-button bg-brand-violet px-7 py-4 font-bold text-brand-ivory transition-opacity hover:opacity-90"
-        >
-          Quero adotar
-        </a>
+        <AdoptButton />
       </div>
 
       <Image

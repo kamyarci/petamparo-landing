@@ -17,9 +17,8 @@ export default function Footer() {
         </Link>
 
         <p className="text-sm leading-relaxed text-brand-lavender">
-          Proteção animal é um compromisso coletivo.
-          <br />
-          PetAmparo. O cuidado nos conecta.
+          Juntos podemos fazer a diferença e ser a voz dos que não têm!
+          <br />© 2027 PetAmparo. Todos os direitos reservados.
         </p>
       </div>
 

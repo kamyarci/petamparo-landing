@@ -9,12 +9,13 @@ export default function Partners() {
     >
       <div className="flex flex-col gap-3">
         <h2 className="text-4xl leading-tight font-extrabold md:text-5xl">
-          Seu trabalho também pode ser <span className="text-brand-saffron">amparo.</span>
+          Seja um parceiro e <span className="text-brand-saffron">transforme vidas</span> com a
+          gente
         </h2>
 
         <p className="max-w-2xl text-lg leading-relaxed">
-          Conecte seu estabelecimento a quem precisa de atendimento. Faça parte de uma rede com
-          pagamentos diretos e registros claros.
+          Sua clínica, pet shop ou casa agropecuária pode fazer ainda mais diferença. Junte-se à
+          rede PetAmparo e ajude animais resgatados a receberem o cuidado que merecem.
         </p>
       </div>
 

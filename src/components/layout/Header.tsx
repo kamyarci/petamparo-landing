@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import RippleButton from "@/components/ui/RippleButton";
 import { navigation } from "@/data/navigation";
 
 export default function Header() {
@@ -68,7 +69,7 @@ export default function Header() {
             <li key={href}>
               <a
                 href={href}
-                className="text-sm font-extrabold whitespace-nowrap transition-opacity hover:opacity-70"
+                className="text-lg font-extrabold whitespace-nowrap transition-opacity hover:opacity-70"
               >
                 {label}
               </a>
@@ -77,12 +78,9 @@ export default function Header() {
         </ul>
       </nav>
 
-      <button
-        type="button"
-        className="hidden rounded-button border border-brand-violet px-7 py-4 font-bold whitespace-nowrap transition-colors hover:bg-brand-violet hover:text-brand-ivory xl:block"
-      >
+      <RippleButton className="hidden w-60 rounded-button border border-brand-violet px-7 py-3 font-bold whitespace-nowrap xl:block">
         Acessar plataforma
-      </button>
+      </RippleButton>
 
       <button
         ref={openButtonRef}
@@ -160,12 +158,12 @@ export default function Header() {
             </ul>
           </nav>
 
-          <button
-            type="button"
+          <RippleButton
+            rippleColor="var(--color-brand-tangerine)"
             className="w-full rounded-button bg-brand-violet px-7 py-4 font-bold text-brand-ivory transition-opacity hover:opacity-90"
           >
             Acessar plataforma
-          </button>
+          </RippleButton>
         </div>
       )}
     </header>

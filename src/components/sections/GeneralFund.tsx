@@ -8,15 +8,16 @@ export default function GeneralFund() {
     >
       <div className="flex flex-col gap-6 desktop:col-span-3">
         <h2 className="text-4xl leading-tight font-extrabold desktop:text-5xl">
-          Nem toda urgência
+          Ajude vários animais
           <br />
-          ganha visibilidade.
+          ao mesmo tempo.
         </h2>
 
         <p className="text-lg leading-relaxed desktop:text-xl">
-          Com o Fundo Geral, sua doação pode ajudar animais que ainda não receberam o apoio
-          necessário. Os recursos são distribuídos conforme critérios de risco, urgência, impacto do
-          atendimento e tempo de espera, não pela popularidade de um caso.
+          Você pode escolher um caso específico e acompanhar a história daquele animal, ou
+          contribuir para o fundo geral. E se um caso for encerrado sem atendimento, o valor da sua
+          doação vai automaticamente para o fundo geral, que é usado para ajudar outros animais em
+          situação semelhante. Nada se perde.
         </p>
       </div>
 

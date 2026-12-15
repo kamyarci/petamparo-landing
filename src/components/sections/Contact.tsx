@@ -15,7 +15,7 @@ export default function Contact() {
         </h2>
 
         <p className="text-lg leading-relaxed md:text-xl">
-          Dúvidas, sugestões ou interesse em parceria? Envie uma mensagem pra gente.
+          Dúvidas, sugestões ou quer saber mais sobre a plataforma? Responderemos em breve.
         </p>
       </div>
 

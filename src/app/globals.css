@@ -24,6 +24,70 @@
   --container-page: 1550px;
   --container-content: 80rem;
   --container-reading: 48rem;
+
+  --animate-ripple: ripple 1200ms ease-out both;
+  --animate-ripple-text: ripple-text 1200ms ease-out;
+  --animate-heart-pop: heart-pop 700ms ease-out both;
+  --animate-heart-burst: heart-burst 650ms ease-out 500ms both;
+
+  @keyframes ripple {
+    0% {
+      opacity: 0.9;
+      transform: scale(0);
+    }
+    60% {
+      opacity: 1;
+      transform: scale(2);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(2);
+    }
+  }
+
+  @keyframes ripple-text {
+    25%,
+    65% {
+      color: var(--color-brand-ivory);
+    }
+  }
+
+  @keyframes heart-pop {
+    0% {
+      transform: scale(0);
+    }
+    35% {
+      transform: scale(1.2);
+    }
+    55% {
+      transform: scale(0.95);
+    }
+    75% {
+      opacity: 1;
+      transform: scale(1.3);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(1.8);
+    }
+  }
+
+  @keyframes heart-burst {
+    0% {
+      opacity: 0;
+      transform: scale(0.4);
+    }
+    15% {
+      opacity: 1;
+    }
+    60% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translate(var(--burst-x), var(--burst-y)) scale(1.1);
+    }
+  }
 }
 
 @theme inline {

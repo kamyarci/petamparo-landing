@@ -8,15 +8,14 @@ export default function AnimalCare() {
       className="flex flex-col gap-8 rounded-section bg-brand-ivory px-6 py-14 text-brand-violet md:px-10 desktop:px-16 desktop:py-24"
     >
       <h2 className="text-4xl leading-tight font-extrabold md:text-5xl desktop:text-6xl">
-        Uma vida.
-        <br />
-        Todo o cuidado que ela precisa.
+        Você pode salvar uma vida hoje <br className="hidden md:block" />
+        sem sair de casa!
       </h2>
 
       <div className="grid grid-cols-1 items-center gap-10 desktop:grid-cols-5 desktop:gap-16">
         <div className="relative mx-auto w-full max-w-md desktop:col-span-2 desktop:max-w-none">
           <Image
-            src="/images/animal-care-dog.svg"
+            src="/images/animal-care.svg"
             alt="Cachorro alegre olhando para a câmera"
             width={600}
             height={600}
@@ -24,8 +23,8 @@ export default function AnimalCare() {
           />
 
           <div className="absolute bottom-0 left-4 rounded-2xl bg-brand-violet px-5 py-4 text-brand-ivory md:left-8">
-            <p className="font-extrabold">Doe com confiança.</p>
-            <p className="text-sm">Saiba exatamente para onde vai sua doação.</p>
+            <p className="font-extrabold">Toda ajuda conta.</p>
+            <p className="text-sm">Juntos, a gente faz a diferença.</p>
           </div>
         </div>
 

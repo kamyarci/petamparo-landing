@@ -7,26 +7,26 @@ export const howItWorksSteps = [
   {
     title: "Doações Seguras",
     description:
-      "Você escolhe apoiar um caso específico ou contribuir com o Fundo Geral, acompanhando a destinação dos recursos.",
+      "Doe para um caso específico ou para o fundo geral. O valor fica guardado e só é repassado após a comprovação do atendimento, direto para quem cuidou do animal.",
   },
   {
     title: "Estabelecimentos Parceiros",
     description:
-      "Clínicas, fornecedores e outros estabelecimentos parceiros atendem às necessidades dos animais e recebem pagamentos diretamente pela plataforma.",
+      "Clínicas veterinárias, casas agropecuárias, pet shops e fornecedores de ração e medicamentos recebem os pagamentos diretamente, sem intermediários.",
   },
   {
     title: "Adoção Responsável",
     description:
-      "Interessados em adotar passam por uma triagem conduzida pelo responsável pelo animal.",
+      "Animais tratados e recuperados ficam disponíveis para adoção. Quem se interessar passa por uma triagem carinhosa para garantir que o animal vai para um lar seguro e cheio de amor.",
   },
   {
     title: "Acompanhamento Pós-Adoção",
     description:
-      "Após a adoção, o responsável acompanha a adaptação e as condições do animal por meio de atualizações do adotante.",
+      "A história não termina na adoção. A gente acompanha o animal por um tempo para garantir que ele está bem, feliz e no lugar certo.",
   },
   {
-    title: "Transparência Financeira",
+    title: "Transparência Total",
     description:
-      "Acompanhe os valores arrecadados, disponíveis, reservados e utilizados, sabendo como os recursos são destinados.",
+      "Você acompanha para onde foi cada doação, qual animal foi ajudado, o que foi feito e quem cuidou dele.",
   },
 ];

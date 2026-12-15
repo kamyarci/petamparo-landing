@@ -1,16 +1,16 @@
 import type { Plan } from "@/types/plan";
 
 const featureLabels = [
-  "Pagamentos pela plataforma",
-  "Painel do estabelecimento",
-  "Suporte",
-  "Listagem na rede de parceiros",
-  "Histórico público de atendimentos",
-  "Avaliações no perfil",
-  "Destaque nas buscas",
+  "Recebe pagamentos via plataforma",
+  "Acesso ao painel do estabelecimento",
+  "Suporte via plataforma",
+  "Aparece na listagem de parceiros",
+  "Histórico de atendimentos público",
+  "Avaliações de resgatadores e adotantes",
+  "Destaque na busca por avaliação e região",
   "Selo Parceiro Verificado¹",
-  "Indicação pós-adoção",
-  "Relatórios detalhados",
+  "Indicação ao tutor após adoção",
+  "Relatórios detalhados de atendimentos",
 ];
 
 function withFeatures(includedCount: number) {
@@ -21,21 +21,21 @@ export const plans: Plan[] = [
   {
     name: "Gratuito",
     price: 0,
-    description: "Para começar a receber pela plataforma.",
+    description: "Sem custo.",
     features: withFeatures(3),
     highlighted: false,
   },
   {
     name: "Básico",
     price: 49,
-    description: "Para ser encontrado por quem precisa de atendimento.",
+    description: "Cobrado mensalmente.",
     features: withFeatures(6),
     highlighted: false,
   },
   {
     name: "Pro",
     price: 99,
-    description: "Para se destacar e ganhar a confiança da rede.",
+    description: "Cobrado mensalmente.",
     features: withFeatures(10),
     highlighted: true,
   },

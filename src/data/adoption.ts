@@ -1,12 +1,12 @@
 export const adoptionSteps = [
   {
-    title: "Antes: uma escolha consciente.",
+    title: "Será que vocês combinam?",
     description:
-      "Triagem para entender a rotina, o ambiente e as necessidades de quem vai adotar e de quem será acolhido.",
+      "Você conta um pouquinho sobre sua vida e sua rotina, e o resgatador avalia tudo com muito carinho. Deu certo? É só acertar os detalhes e ir buscar seu novo companheiro!",
   },
   {
-    title: "Depois: presença que ampara.",
+    title: "E depois da adoção?",
     description:
-      "Acompanhamento pós-adoção para apoiar a adaptação e fortalecer o vínculo com a nova família.",
+      "A história não termina aí. A gente acompanha vocês por um tempo pra garantir que ele está bem, feliz e no lugar certo.",
   },
 ];

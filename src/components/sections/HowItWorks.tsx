@@ -14,7 +14,7 @@ export default function HowItWorks() {
       <h2 className="text-4xl leading-tight font-extrabold md:text-5xl">
         Veja como <span className="text-brand-saffron">o seu apoio</span>
         <br />
-        transforma vidas.
+        transforma vidas
       </h2>
 
       <div className="flex flex-wrap gap-2 md:gap-4 desktop:order-last desktop:col-span-2">

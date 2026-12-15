@@ -9,20 +9,18 @@ export default function DonationSecurity() {
 
       <div className="flex flex-col items-start gap-6">
         <h2 className="text-4xl leading-tight font-extrabold md:text-5xl desktop:text-6xl">
-          Confiança
+          Sem desvios,
           <br />
-          não se pede.
-          <br />
-          Se mostra.
+          sem intermediários.
         </h2>
 
         <p className="text-lg leading-relaxed md:text-xl">
-          Ao doar pelo PetAmparo, você pode acompanhar o destino da sua contribuição. Os pagamentos
-          são feitos diretamente aos estabelecimentos responsáveis pelo cuidado dos animais.
+          No PetAmparo, você sabe exatamente para onde vai cada centavo. Sua doação é vinculada a um
+          caso real e só chega ao destino após a comprovação do atendimento.
         </p>
 
         <a href="#faq" className="font-extrabold hover:underline">
-          Saiba como protegemos sua doação
+          Meu dinheiro vai mesmo para o animal?
         </a>
       </div>
 
@@ -45,20 +43,20 @@ export default function DonationSecurity() {
 
         <div className="w-5/6 self-start rounded-full bg-brand-ivory px-6 py-4 text-center md:w-4/6 md:px-8 md:py-5">
           <h3 className="text-2xl font-extrabold md:text-3xl">Sua doação</h3>
-          <p className="mt-1 md:text-lg">Pagamento confirmado.</p>
+          <p className="mt-1 md:text-lg">Vinculada a um caso real.</p>
         </div>
 
         <div className="w-5/6 self-end rounded-full bg-brand-lavender px-6 py-4 text-center md:w-3/4 md:px-8 md:py-5">
-          <h3 className="text-2xl font-extrabold md:text-3xl">Uma necessidade</h3>
-          <p className="mt-1 md:text-lg">Recurso reservado.</p>
+          <h3 className="text-2xl font-extrabold md:text-3xl">Valor guardado</h3>
+          <p className="mt-1 md:text-lg">Até comprovar o atendimento.</p>
         </div>
 
         <div className="w-full self-center rounded-full bg-brand-violet px-6 py-4 text-center text-brand-ivory md:w-3/4 md:px-8 md:py-5">
           <h3 className="text-2xl font-extrabold text-brand-saffron md:text-3xl">
-            Quem cuida recebe.
+            Quem cuidou recebe.
           </h3>
 
-          <p className="mt-1 md:text-lg">Pagamento direto ao estabelecimento.</p>
+          <p className="mt-1 md:text-lg">Direto, sem intermediários.</p>
         </div>
       </div>
     </section>

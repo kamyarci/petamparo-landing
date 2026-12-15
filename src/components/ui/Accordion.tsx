@@ -25,7 +25,7 @@ export default function Accordion({ items }: AccordionProps) {
         return (
           <div
             key={item.question}
-            className={`overflow-hidden rounded-card transition-colors ${
+            className={`overflow-hidden rounded-card transition-colors duration-300 ${
               isOpen ? "bg-brand-saffron" : "bg-brand-ivory"
             }`}
           >
@@ -40,19 +40,36 @@ export default function Accordion({ items }: AccordionProps) {
               >
                 {item.question}
 
-                <span aria-hidden="true" className="text-xl">
-                  {isOpen ? "−" : "+"}
-                </span>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  className="size-4 shrink-0"
+                >
+                  <path d="M3 8h10" />
+                  <path
+                    d="M8 3v10"
+                    className={`origin-center transition-transform duration-300 motion-reduce:transition-none ${
+                      isOpen ? "scale-y-0" : ""
+                    }`}
+                  />
+                </svg>
               </button>
             </h3>
 
             <div
               id={panelId}
               aria-labelledby={buttonId}
-              hidden={!isOpen}
-              className="px-5 pb-5 leading-relaxed md:px-7"
+              inert={!isOpen}
+              className={`grid transition-all duration-300 ease-out motion-reduce:transition-none ${
+                isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+              }`}
             >
-              <p>{item.answer}</p>
+              <div className="overflow-hidden">
+                <p className="px-5 pb-5 leading-relaxed md:px-7">{item.answer}</p>
+              </div>
             </div>
           </div>
         );

@@ -11,21 +11,21 @@ export default function Hero() {
         </h1>
 
         <p className="max-w-2xl text-lg leading-relaxed desktop:text-xl">
-          Com o PetAmparo, você sabe para onde vai sua doação. Com poucos cliques, você apoia
-          resgates, acompanha tratamentos e encontra seu próximo companheiro, tudo com segurança e
+          Com o PetAmparo sua doação chega direto para quem precisa. Com poucos cliques você apoia
+          resgates, acompanha tratamentos e encontra seu próximo pet, tudo com segurança e
           transparência.
         </p>
 
         <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
           <a
             href="#contato"
-            className="rounded-button bg-brand-violet px-7 py-4 font-bold text-brand-ivory transition-opacity hover:opacity-90"
+            className="w-60 rounded-button bg-brand-violet px-7 py-4 text-center font-bold text-brand-ivory transition-opacity hover:opacity-90"
           >
             Quero fazer parte
           </a>
 
           <a href="#como-funciona" className="font-bold hover:underline">
-            Conheça o PetAmparo
+            Conheça a PetAmparo
           </a>
         </div>
       </div>

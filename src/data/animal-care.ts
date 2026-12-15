@@ -1,20 +1,20 @@
 export const animalCareSteps = [
   {
     id: "01",
-    title: "Um caso, várias necessidades",
+    title: "Sua doação vira cuidado",
     description:
-      "Consultas, exames, cirurgias, medicamentos e alimentação. Todas as necessidades e atualizações do animal reunidas em um único lugar.",
+      "Ração, remédio, consulta, cirurgia... Você ajuda com o que aquele animal mais precisa no momento, em poucos cliques.",
   },
   {
     id: "02",
-    title: "Você escolhe como ajudar",
+    title: "Acompanhe o tratamento",
     description:
-      "Contribua para uma necessidade específica ou para o Fundo Geral e acompanhe como sua doação é utilizada.",
+      "Do primeiro atendimento até a recuperação, você vê de perto o progresso de quem ajudou e comemora cada melhora com a gente.",
   },
   {
     id: "03",
-    title: "O pagamento chega a quem cuida",
+    title: "Adote com confiança",
     description:
-      "Os pagamentos são realizados diretamente aos estabelecimentos responsáveis pelo atendimento, com registros vinculados ao caso, garantindo maior segurança e transparência.",
+      "Se apaixonou por um deles? Depois de recuperados, eles ficam prontos para encontrar um novo lar. Quem sabe não é o seu?",
   },
 ];

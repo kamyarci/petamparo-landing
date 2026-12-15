@@ -17,7 +17,7 @@ export default function PlanSelector({ plans }: PlanSelectorProps) {
   );
 
   return (
-    <div className="mx-auto mt-4 flex w-full max-w-md flex-col gap-8 desktop:max-w-5xl">
+    <div className="mx-auto mt-4 flex w-full max-w-md flex-col gap-8 desktop:max-w-6xl">
       <div className="flex justify-center gap-2 desktop:hidden">
         {plans.map((plan, index) => (
           <button

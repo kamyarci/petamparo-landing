@@ -16,16 +16,17 @@ export default function FAQ() {
         </h2>
 
         <p className="max-w-xs text-lg leading-relaxed">
-          Respostas rápidas para as principais dúvidas sobre doações, adoção e parceria.
+          Tire suas dúvidas sobre doações, adoção e como o PetAmparo funciona para garantir que cada
+          animal receba o cuidado que merece.
         </p>
       </div>
 
       <Image
         src="/shapes/paw.svg"
         alt=""
-        width={350}
-        height={350}
-        className="absolute -bottom-12 -left-12 -z-10 h-auto w-48 desktop:-bottom-22 desktop:-left-22 desktop:w-auto"
+        width={340}
+        height={340}
+        className="absolute -bottom-12 -left-12 -z-10 h-auto w-48 desktop:-bottom-30 desktop:-left-22 desktop:w-auto"
       />
 
       <div className="desktop:col-span-2">
